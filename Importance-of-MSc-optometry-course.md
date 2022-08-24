@@ -1,0 +1,11 @@
+![MSc Optometry colleges in Kerala  MSc Optometry courses in Kerala](https://user-images.githubusercontent.com/110033273/186394894-8a292d75-651e-4dd3-a97f-bacf23e81fa4.jpg)
+Importance of [MSc optometry course](https://www.rayhancollege.com/)
+
+The most important aspect of this post-graduate degree is that it is one of the few optometry degrees that provide both a strong theoretical and practical foundation.
+ A student will learn how to diagnose and treat vision disorders, including the detection of common eye diseases such as glaucoma, macular degeneration, and cataracts. 
+They will also learn how to diagnose and treat ocular conditions such as astigmatism, nearsightedness, and farsightedness
+The [MSc Optometry degree at Rayhan ](https://www.rayhancollege.com/)College of Optometry is a two-year course that start after the Bsc optometry. The course is recognized and it is affiliated with the College of Optometrists. The MSc Optometry course in Kerala includes clinical placements at the College's teaching hospital, and the College also has a relationship with the Eye Hospital. The MSc Optometry college in Kerala is a great way to explore a field that has many diverse opportunities. With an MSc Optometry degree, a student can work in public health care, the pharmaceutical industry, or private practice.
+
+[MSc Optometry colleges in Kerala](https://www.rayhancollege.com/) offer a two-year course in optometry, where the students are taught all the latest techniques in the field. They are given a lot of hands-on experience in labs and clinical settings. The  MSc Optometry course in Kerala prepares them for jobs in clinics, optometry shops, and hospitals. 
+
+MSc Optometry colleges in Kerala offer courses in Optometry, Optometry Assistant, and Optometry Management. These programs teach students about eye diseases, eye conditions, and eye care. Students can also learn about contact lenses, eyeglasses, and other vision aids. Students will have to take the Optometry Admission to be accepted into the program. They will also need to have a bachelor's degree in any field. The program lasts for two years and costs are affordable
